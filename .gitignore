@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+*.user
+# local data created by the app (never publish)
+beneflex.key
+beneflex_data.dat
+beneflex_data.dat.bak
+settings.json
+BeneflexStorage/
+connection_log.txt

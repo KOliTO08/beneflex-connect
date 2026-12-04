@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- lets the project also be built on non-Windows machines (it still RUNS only on Windows) -->
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <RootNamespace>BeneflexConnect</RootNamespace>
+    <!-- System.Security.Cryptography.ProtectedData (Windows DPAPI) is already part of Windows Desktop in .NET 10 -->
+  </PropertyGroup>
+
+</Project>
